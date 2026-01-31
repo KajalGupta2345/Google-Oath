@@ -1,18 +1,10 @@
-const express = require('express');
-
 require('dotenv').config();
-
+const express = require('express');
 const passport = require('passport');
-
 const { Strategy: GoogleStrategy } = require('passport-google-oauth20');
-
 const jwt = require('jsonwebtoken');
 
-
-
 const app = express();
-
-
 
 app.use(passport.initialize());
 
